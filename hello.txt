@@ -1,2 +1,4 @@
-你好，世界
-key=中文
+hello,world
+key=English
+hello,world
+key=English
